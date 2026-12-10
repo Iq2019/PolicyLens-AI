@@ -1,0 +1,62 @@
+{
+    "project": "PolicyLens AI",
+    "phase": 6,
+    "filename": "sample_education_policy.txt",
+    "questions_and_answers": [
+        {
+            "question": "What are the main objectives of this policy?",
+            "answer": "The main objectives of the policy are to improve literacy rates, strengthen teacher training, and expand digital learning facilities.",
+            "confidence": "high",
+            "insufficient_evidence": false,
+            "source_references": [
+                {
+                    "chunk_id": "CH1",
+                    "reason": "This passage explicitly lists the objectives of the policy in section 2."
+                }
+            ]
+        },
+        {
+            "question": "Which stakeholders are responsible for implementation?",
+            "answer": "The uploaded policy document does not contain enough relevant information to answer this question.",
+            "confidence": "low",
+            "insufficient_evidence": true,
+            "source_references": []
+        },
+        {
+            "question": "What implementation challenges are mentioned?",
+            "answer": "The implementation challenges mentioned in the policy include insufficient funding, infrastructure limitations, and teacher shortages.",
+            "confidence": "high",
+            "insufficient_evidence": false,
+            "source_references": [
+                {
+                    "chunk_id": "CH1",
+                    "reason": "This passage explicitly lists the major challenges under the 'Challenges' section."
+                }
+            ]
+        },
+        {
+            "question": "How does the policy monitor its performance?",
+            "answer": "The policy mentions that the government should improve monitoring systems as part of its recommendations, indicating an intention to enhance how the policy's performance is tracked. However, there are no explicit details on the current mechanisms or processes used to monitor the policy's performance.",
+            "confidence": "medium",
+            "insufficient_evidence": true,
+            "source_references": [
+                {
+                    "chunk_id": "CH1",
+                    "reason": "This passage includes the recommendation to improve monitoring systems, which relates to performance monitoring."
+                }
+            ]
+        },
+        {
+            "question": "What is the exact annual budget allocated to this policy?",
+            "answer": "The supplied policy passages do not specify the exact annual budget allocated to this policy.",
+            "confidence": "high",
+            "insufficient_evidence": true,
+            "source_references": [
+                {
+                    "chunk_id": "CH1",
+                    "reason": "The passage discusses objectives, implementation, challenges, and recommendations but does not mention any specific budget figures."
+                }
+            ]
+        }
+    ]
+}

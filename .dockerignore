@@ -1,0 +1,28 @@
+.git
+.gitignore
+.env
+.env.*
+__pycache__
+*.py[cod]
+.ipynb_checkpoints
+.venv
+venv
+.pytest_cache
+logs/*.log
+
+# Local databases and runtime files
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/uploads/
+data/vector_store/
+data/faiss_index/
+reports/
+phase12_backups/
+pytest-cache-files-*/
+
+# Additional submission exclusions
+*_backup.py
+*_pre_*.py
+data/agent_outputs/
+data/intelligence_outputs/intelligence_overview.json

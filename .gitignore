@@ -1,0 +1,63 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.pytest_cache_files/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter / Deepnote
+.ipynb_checkpoints/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Runtime data and private uploads
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/uploads/
+data/vector_store/
+data/faiss_index/
+data/intelligence_outputs/
+logs/
+reports/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Project backups and temporary test caches
+phase12_backups/
+pytest-cache-files-*/
+
+# Additional submission exclusions
+*_backup.py
+*_pre_*.py
+data/agent_outputs/
+data/intelligence_outputs/intelligence_overview.json
+
+# Include application sample intelligence assets
+!data/intelligence_outputs/
+!data/intelligence_outputs/sample_policy_intelligence.json
+!data/intelligence_outputs/extended_specialist_results.json
