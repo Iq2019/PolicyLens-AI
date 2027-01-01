@@ -22,3 +22,4 @@ python-multipart==0.0.34
 requests==2.33.0
 pytesseract==0.3.13
 Pillow==13.0.0
+pyarrow==26.0.1
